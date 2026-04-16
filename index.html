@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Space</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="stars-bg"></div>
+
+    <header>
+        <h1>Our Space</h1>
+        <p class="subtitle">Across the miles, closer than ever</p>
+    </header>
+
+    <nav class="floating-nav">
+        <button class="nav-btn active" data-target="home-view">Home</button>
+        <button class="nav-btn" data-target="story-view">Our Story</button>
+        <button class="nav-btn" data-target="letters-view">Letters</button>
+    </nav>
+
+    <main class="view-container">
+        <!-- HOME VIEW -->
+        <section id="home-view" class="view active">
+            <!-- Miss You Section -->
+            <section class="miss-you-section">
+                <button id="missYouBtn" class="glow-button">
+                    <span class="heart-icon">❤️</span>
+                    <span class="btn-text">Thinking of You</span>
+                </button>
+                <p id="pingStatus" class="status-msg"></p>
+            </section>
+
+            <!-- Flight Message Section -->
+            <section class="fortune-section">
+                <div class="cookie-container" id="cookieContainer" onclick="crackCookie()">
+                    <div class="fortune-slip" id="fortuneSlip">
+                        <p id="fortuneText">A message is arriving...</p>
+                    </div>
+                    <div class="emoji-cookie">✈️</div>
+                </div>
+                <p class="instruction">Tap the plane to receive a message! ✈️</p>
+                <button id="resetCookieBtn" class="reset-btn">Get another message</button>
+            </section>
+        </section>
+
+        <!-- STORY TIMELINE VIEW -->
+        <section id="story-view" class="view">
+            <h2 class="view-title">Chaotic Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Nov 27, 2023</h3>
+                        <p>The day I propesed you and deleted the message 🤣. But , fortunately you got that messgae
+                            sucsessfully.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Dec 13, 2023</h3>
+                        <p>Our very first long talk on the phone. Unforgettable!🤣 Yaad che mara ba ne sambhday gayu
+                            tu..</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Jan 01, 2024</h3>
+                        <p>Starting the New Year from across the world. Ane tu mane mukva ayo to URJA 2024 ma thi..</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Nov 25, 2024</h3>
+                        <p>Our first kiss..So unexpecting🫨.Then , kisses continues for several months.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Nov 27, 2024</h3>
+                        <p>One year completed.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Feb 9, 2025</h3>
+                        <p>End of the tution🥺.End of meeting everyday.Long distance started.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>March 13, 2025</h3>
+                        <p>Wildly kissed each other. And, then went for panipuri eating.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>March 14, 2025</h3>
+                        <p>Apdi chats pakdai gai 🤣🥺 & vaato pan bandh thai gai for 7 months.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>June 22, 2025</h3>
+                        <p>Started to talk again & and till now continue to talk.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Nov 27,2025</h3>
+                        <p>After 7 months , we have done kiss again.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Feb 18, 2026</h3>
+                        <p>Done something crazy🤣 but, I was so much sad. Because, You have to go America.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Today</h3>
+                        <p>VERY MUCH HAPPY WITH YOU .</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LETTERS VIEW -->
+        <section id="letters-view" class="view">
+            <h2 class="view-title">Open When...</h2>
+            <div class="letters-grid">
+                <div class="envelope" onclick="openLetter(this)">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-text">... you miss me</div>
+                    <div class="letter-paper">I'm always with you in your heart, no matter the time zone! ❤️ "I didn't
+                        know it was possible to miss someone this much. Every little thing reminds me of you, and it
+                        makes my heart ache in the best way possible. You make me feel so special and loved, and I
+                        honestly don't know what I'd do without your infectious laughter and calming presence. Life is
+                        just better with you in it, and I'm counting down the seconds until I can feel your arms around
+                        me again."</div>
+                </div>
+                <div class="envelope" onclick="openLetter(this)">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-text">... you had a bad day</div>
+                    <div class="letter-paper">Take a deep breath. I'm so proud of how hard you work. You've got this!
+                        You are so much more than whatever is bringing you down . To me, you're incredible , strong. I
+                        am so grateful that I have you in my life. </div>
+                </div>
+                <div class="envelope" onclick="openLetter(this)">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-text">... you need a smile</div>
+                    <div class="letter-paper">Aree tane yaad che pelo ek nano chokro mane ayo ane mane bolva lagyo to ke
+                        "Masi, Tamne ek jaadu batavu..." 😂 Love you!</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
